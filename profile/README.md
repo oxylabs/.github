@@ -11,7 +11,7 @@ Welcome to Oxylabs on GitHub!
 Whether you're doing web scraping at scale, routing traffic through proxies, or giving an AI agent a window onto the live web, you're in the right place.
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=org-profile&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-<a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=org-profile&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -31,11 +31,11 @@ Oxylabs gives you the tools and infrastructure to do that. You choose how much h
 | If you say...                                                       | Oxylabs gives you...                                                                                                                                |
 |---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
 | *"My app or AI agent needs to search the live web and read pages."* | The newest Oxylabs product: one REST API with two endpoints ([Web API](https://oxylabs.io/products/web-api/?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)).                                       |
-| *"I need to scrape pages and get clean data back."*                 | Web scraping through one REST call ([Web API `/scrape` endpoint](https://developers.oxylabs.io/products/web-api/scrape)).                            |
+| *"I need to scrape pages and get clean data back."*                 | Web scraping through one REST call ([Web API `/scrape` endpoint](https://developers.oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)).                            |
 | *"I already have a scraper. I need the roads to the web."*          | A large network of IP addresses to route your own requests through ([Proxies](https://oxylabs.io/products?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)).                                        |
 | *"My pipeline keeps getting stopped."*                              | An AI-powered proxy solution that manages the hard parts for you ([Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)).                      |
 | *"I need a real browser, or my AI agent does."*                     | A cloud-based browser you control remotely ([Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)).                                            |
-| *"I'm building with an AI coding assistant."*                       | Official [Agent Skills](https://developers.oxylabs.io/ai-workflows/agent-skills) and [MCP servers](https://developers.oxylabs.io/ai-workflows/mcp). |
+| *"I'm building with an AI coding assistant."*                       | Official [Agent Skills](https://developers.oxylabs.io/ai-workflows/agent-skills?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) and [MCP servers](https://developers.oxylabs.io/ai-workflows/mcp?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877). |
 
 ## Built for you
 
@@ -48,20 +48,20 @@ Oxylabs gives you the tools and infrastructure to do that. You choose how much h
 
 ### Web API
 
-An all-in-one REST API for web search and page data collection, and the home of Oxylabs web scraping. The Oxylabs [Web API](https://developers.oxylabs.io/products/web-api) gives applications and AI agents live access to the open web through a unified REST interface.
+An all-in-one REST API for web search and page data collection, and the home of Oxylabs web scraping. The Oxylabs [Web API](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) gives applications and AI agents live access to the open web through a unified REST interface.
 
 Finding the right, fresh pages is one problem. Reading them reliably is another. Web API handles both. It takes care of JavaScript rendering, bot traffic challenges, proxy rotation, and geo-targeting, and exposes separate endpoints for the different stages of web data acquisition:
 
 | Endpoint | What it does | You send | Docs |
 |---|---|---|---|
-| `/search` | Discovers and ranks organic web results from the live web | A keyword or query | [/search](https://developers.oxylabs.io/products/web-api/search) |
-| `/scrape` | Web scraping: renders a page and extracts its data as Markdown, HTML, JSON, or a screenshot | A page URL | [/scrape](https://developers.oxylabs.io/products/web-api/scrape) |
+| `/search` | Discovers and ranks organic web results from the live web | A keyword or query | [/search](https://developers.oxylabs.io/products/web-api/search?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| `/scrape` | Web scraping: renders a page and extracts its data as Markdown, HTML, JSON, or a screenshot | A page URL | [/scrape](https://developers.oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
 
 **Search to find, scrape to read.** Search results are snippets, so anything you need to be accurate about comes from a `/scrape`.
 
 #### `/search`: find pages on the live web
 
-Returns ranked organic web results for a keyword or query. Each result includes a title, a URL, a short snippet, and its position. Use it to discover the pages worth reading, then read them with `/scrape`. Full parameters: [/search docs](https://developers.oxylabs.io/products/web-api/search).
+Returns ranked organic web results for a keyword or query. Each result includes a title, a URL, a short snippet, and its position. Use it to discover the pages worth reading, then read them with `/scrape`. Full parameters: [/search docs](https://developers.oxylabs.io/products/web-api/search?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
 
 #### `/scrape`: web scraping for any page
 
@@ -69,18 +69,18 @@ Fetches a page by URL and handles JavaScript rendering, proxy rotation, access c
 
 - **Multiple output formats.** Request Markdown, HTML, JSON, or a screenshot, and more than one in a single request.
 - **JavaScript rendering and geo-targeting.** Render single-page apps before capture, and route requests through a chosen country for regional pricing, language, and content.
-- **AI Parsing.** Extract structured JSON from any page in one request, using a natural-language prompt or a JSON Schema. Check [here](https://developers.oxylabs.io/products/web-api/scrape/ai-parsing).
-- **Dedicated scrapers.** Target-specific endpoints with structured field extraction, covering search engines (Google, Bing), commerce sites (Amazon, Walmart, Target, and more), media (YouTube), and AI platforms (ChatGPT, Gemini, Perplexity). Learn more [here](https://developers.oxylabs.io/products/web-api/scrape/dedicated-scrapers).
-- **Flexible delivery.** Realtime responses, async single jobs, and async batch, with results by polling, webhook, or cloud storage delivery. More information [here](https://developers.oxylabs.io/products/web-api/scrape/delivery-modes).
-- **Endpoint Discovery.** List all up-to-date scrape endpoints and their parameters at runtime instead of hardcoding them. [More info](https://developers.oxylabs.io/products/web-api/scrape/endpoint-discovery).
+- **AI Parsing.** Extract structured JSON from any page in one request, using a natural-language prompt or a JSON Schema. Check [here](https://developers.oxylabs.io/products/web-api/scrape/ai-parsing?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
+- **Dedicated scrapers.** Target-specific endpoints with structured field extraction, covering search engines (Google, Bing), commerce sites (Amazon, Walmart, Target, and more), media (YouTube), and AI platforms (ChatGPT, Gemini, Perplexity). Learn more [here](https://developers.oxylabs.io/products/web-api/scrape/dedicated-scrapers?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
+- **Flexible delivery.** Realtime responses, async single jobs, and async batch, with results by polling, webhook, or cloud storage delivery. More information [here](https://developers.oxylabs.io/products/web-api/scrape/delivery-modes?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
+- **Endpoint Discovery.** List all up-to-date scrape endpoints and their parameters at runtime instead of hardcoding them. [More info](https://developers.oxylabs.io/products/web-api/scrape/endpoint-discovery?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
 
-Full parameters and output formats: [/scrape docs](https://developers.oxylabs.io/products/web-api/scrape).
+Full parameters and output formats: [/scrape docs](https://developers.oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
 
-**Built for AI agents.** Try requests in the [Web API Playground](https://developers.oxylabs.io/products/web-api/playground), or connect Web API to an agent with Agent Skills, an MCP server, or a one-prompt integration. See Agent Skills and MCP servers below.
+**Built for AI agents.** Try requests in the [Web API Playground](https://developers.oxylabs.io/products/web-api/playground?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877), or connect Web API to an agent with Agent Skills, an MCP server, or a one-prompt integration. See Agent Skills and MCP servers below.
 
 **Pick it when** you want live web search, web scraping, and structured data for an application or AI agent, without managing proxies. Web API is billed per result or search.
 
-Repository: [oxylabs/web-api](https://github.com/oxylabs/web-api) · Docs: [Web API](https://developers.oxylabs.io/products/web-api) · [Quick start](https://developers.oxylabs.io/get-started/quick-start-web-api) · [API reference](https://developers.oxylabs.io/api-reference/overview) · [For Agents](https://developers.oxylabs.io/products/web-api/for-agents)
+Repository: [oxylabs/web-api](https://github.com/oxylabs/web-api) · Docs: [Web API](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) · [Quick start](https://developers.oxylabs.io/get-started/quick-start-web-api?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) · [API reference](https://developers.oxylabs.io/api-reference/overview?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) · [For Agents](https://developers.oxylabs.io/products/web-api/for-agents?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
 
 ### Proxies: residential, mobile, ISP, datacenter, and more
 
@@ -91,22 +91,22 @@ Match the IP to the job. Oxylabs offers a full range of proxy types, so you can 
 | [Residential Proxies](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) | Real ISP-provided IPs from around the world, rotating or sticky | Run your own scraper through residential IPs with precise geo-targeting |
 | [Mobile Proxies](https://oxylabs.io/products/mobile-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) | IPs from real mobile devices, 140+ locations | See what a mobile user sees |
 | [ISP Proxies](https://oxylabs.io/products/isp-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) and [Dedicated ISP Proxies](https://oxylabs.io/products/dedicated-isp-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) | Static IPs from premium ASN providers. With Dedicated ISP Proxies the IPs are private and you choose the ASN | Keep stable sessions on demanding targets |
-| [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) and [Dedicated Datacenter Proxies](https://developers.oxylabs.io/products/proxies/dedicated-datacenter-proxies) | Fast, cost-effective IPs. Dedicated ones are not shared with anyone else | Scrape at high volume where speed and price matter most |
+| [Datacenter Proxies](https://oxylabs.io/products/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) and [Dedicated Datacenter Proxies](https://developers.oxylabs.io/products/proxies/dedicated-datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) | Fast, cost-effective IPs. Dedicated ones are not shared with anyone else | Scrape at high volume where speed and price matter most |
 | [High-Bandwidth Proxies](https://oxylabs.io/products/high-bandwidth-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) | Proxies for traffic-intensive tasks | Handle jobs such as video and audio scraping |
 
-Docs: [Proxies overview](https://developers.oxylabs.io/products/proxies) · Repositories: [oxylabs/residential-proxies](https://github.com/oxylabs/residential-proxies) (Residential Proxies examples) · Free to try: [oxylabs/free-proxy-list](https://github.com/oxylabs/free-proxy-list)
+Docs: [Proxies overview](https://developers.oxylabs.io/products/proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) · Repositories: [oxylabs/residential-proxies](https://github.com/oxylabs/residential-proxies) (Residential Proxies examples) · Free to try: [oxylabs/free-proxy-list](https://github.com/oxylabs/free-proxy-list)
 
 ### Agent Browser
 
 [Agent Browser](https://oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) is managed browser infrastructure that runs browsers in the cloud, so teams building scrapers and AI agents can collect public data from dynamic websites and run multi-step tasks at scale without maintaining browser or proxy infrastructure. Drive it with Playwright and Puppeteer, or let agents control it through MCP, with location set per session on Oxylabs' own ethically sourced proxy network.
 
-Repository: [oxylabs/agent-browser](https://github.com/oxylabs/agent-browser) · Docs: [Agent Browser](https://developers.oxylabs.io/products/agent-browser)
+Repository: [oxylabs/agent-browser](https://github.com/oxylabs/agent-browser) · Docs: [Agent Browser](https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
 
 ### Web Unblocker
 
 Oxylabs' [Web Unblocker](https://oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) is an AI-powered proxy solution that manages the request process so you can extract public data even from the most difficult websites. It is not a regular proxy: it manages proxy type selection, browser fingerprint generation, retries, sessions, and JavaScript rendering for you. Oxylabs documentation describes it as delivering a much higher success rate than regular proxies.
 
-Repository: [oxylabs/web-unblocker](https://github.com/oxylabs/web-unblocker) · Docs: [Web Unblocker](https://developers.oxylabs.io/products/web-unblocker)
+Repository: [oxylabs/web-unblocker](https://github.com/oxylabs/web-unblocker) · Docs: [Web Unblocker](https://developers.oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
 
 ### Agent Skills and MCP servers
 
@@ -115,19 +115,19 @@ Official Agent Skills teach AI coding assistants how to configure and use Oxylab
 Repositories: [oxylabs/web-api-skills](https://github.com/oxylabs/web-api-skills) · [oxylabs/web-api-mcp](https://github.com/oxylabs/web-api-mcp) · [oxylabs/agent-skills](https://github.com/oxylabs/agent-skills) · [oxylabs/oxylabs-ab-mcp](https://github.com/oxylabs/oxylabs-ab-mcp)
 ## Which product should you use?
 
-Start with your goal. This table follows the guidance in the Oxylabs [help center](https://developers.oxylabs.io/help-center/most-popular-questions/how-do-i-choose-the-right-product).
+Start with your goal. This table follows the guidance in the Oxylabs [help center](https://developers.oxylabs.io/help-center/most-popular-questions/how-do-i-choose-the-right-product?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
 
 | If you want to... | Choose |
 |---|---|
-| Find fresh, relevant pages on the live web for an app or AI agent | [Web API `/search`](https://developers.oxylabs.io/products/web-api/search) |
-| Scrape any page, with JavaScript rendering, geo-targeting, and Markdown, HTML, JSON, or screenshot output | [Web API `/scrape`](https://developers.oxylabs.io/products/web-api/scrape) |
-| Get structured data from Google, Amazon, YouTube, Bing, and more | [Web API dedicated scrapers](https://developers.oxylabs.io/products/web-api/scrape/dedicated-scrapers) |
-| Run your own scraper through residential IPs with precise geo-targeting | [Residential Proxies](https://developers.oxylabs.io/products/proxies/residential-proxies) |
-| See what a mobile user sees | [Mobile Proxies](https://developers.oxylabs.io/products/proxies/mobile-proxies) |
-| Keep stable sessions on demanding targets | [ISP Proxies](https://developers.oxylabs.io/products/proxies/isp-proxies) or [Dedicated ISP Proxies](https://developers.oxylabs.io/products/proxies/dedicated-isp-proxies) |
-| Scrape at high volume where speed and price matter most | [Datacenter Proxies](https://developers.oxylabs.io/products/proxies/datacenter-proxies) or [Dedicated Datacenter Proxies](https://developers.oxylabs.io/products/proxies/dedicated-datacenter-proxies) |
-| Automate a browser, or give an AI agent one | [Agent Browser](https://developers.oxylabs.io/products/agent-browser) |
-| Get reliable access to complex sites with automated request management | [Web Unblocker](https://developers.oxylabs.io/products/web-unblocker) |                                       |
+| Find fresh, relevant pages on the live web for an app or AI agent | [Web API `/search`](https://developers.oxylabs.io/products/web-api/search?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| Scrape any page, with JavaScript rendering, geo-targeting, and Markdown, HTML, JSON, or screenshot output | [Web API `/scrape`](https://developers.oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| Get structured data from Google, Amazon, YouTube, Bing, and more | [Web API dedicated scrapers](https://developers.oxylabs.io/products/web-api/scrape/dedicated-scrapers?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| Run your own scraper through residential IPs with precise geo-targeting | [Residential Proxies](https://developers.oxylabs.io/products/proxies/residential-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| See what a mobile user sees | [Mobile Proxies](https://developers.oxylabs.io/products/proxies/mobile-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| Keep stable sessions on demanding targets | [ISP Proxies](https://developers.oxylabs.io/products/proxies/isp-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) or [Dedicated ISP Proxies](https://developers.oxylabs.io/products/proxies/dedicated-isp-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| Scrape at high volume where speed and price matter most | [Datacenter Proxies](https://developers.oxylabs.io/products/proxies/datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) or [Dedicated Datacenter Proxies](https://developers.oxylabs.io/products/proxies/dedicated-datacenter-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| Automate a browser, or give an AI agent one | [Agent Browser](https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |
+| Get reliable access to complex sites with automated request management | [Web Unblocker](https://developers.oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) |                                       |
 
 
 > [!Tip]
@@ -141,7 +141,7 @@ Large-scale web access comes down to a few hard problems. Here is how each Oxyla
 
 | The challenge | How Oxylabs approaches it |
 |---|---|
-| **Finding and reading the live web** | Web API separates the stages: [`/search`](https://developers.oxylabs.io/products/web-api/search) discovers and ranks results, [`/scrape`](https://developers.oxylabs.io/products/web-api/scrape) renders and extracts pages, with rendering, proxy rotation, and geo-targeting handled for you |
+| **Finding and reading the live web** | Web API separates the stages: [`/search`](https://developers.oxylabs.io/products/web-api/search?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) discovers and ranks results, [`/scrape`](https://developers.oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) renders and extracts pages, with rendering, proxy rotation, and geo-targeting handled for you |
 | **Network routing:** reaching sites from the right place | A proxy network of 177+ million IPs in 195 countries, in residential, mobile, ISP, and datacenter flavors, with targeting down to country, city, state, ZIP code, ASN, and coordinates |
 | **Access reliability:** getting a good response consistently | Web Unblocker manages proxy type, browser fingerprints, retries, sessions, and JavaScript rendering for you |
 | **Resilience to access interruptions:** pages that fight automation | Agent Browser combines adaptive security, CAPTCHA management, and residential proxies in one remote browser |
@@ -192,17 +192,17 @@ And by need:
 
 | I want to...                                                                      | Start with                                                                                                                                                  |
 |-----------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Let an app or AI agent search the live web and read the pages it finds            | [Web API](https://developers.oxylabs.io/products/web-api) (`/search` then `/scrape`)                                                                        |
-| Scrape any page as clean Markdown for an LLM or RAG pipeline                      | [Web API `/scrape`](https://developers.oxylabs.io/products/web-api/scrape) with `markdown` output                                                           |
-| Get structured JSON from any page using a plain-English prompt or a schema        | [Web API AI Parsing](https://developers.oxylabs.io/products/web-api/scrape/ai-parsing)                                                                      |
-| Get structured data from Google, Amazon, YouTube, Bing, and more without building a parser | [Web API dedicated scrapers](https://developers.oxylabs.io/products/web-api/scrape/dedicated-scrapers)                                             |
-| Scrape thousands of URLs                                                          | [Web API delivery modes](https://developers.oxylabs.io/products/web-api/scrape/delivery-modes) (async batch)                                                |
-| Give an AI assistant live web search and scraping tools                           | [Web API](https://developers.oxylabs.io/products/web-api) with the [Web API MCP server](https://github.com/oxylabs/web-api-mcp)                             |
-| Give an AI assistant a remote browser to navigate pages, click, fill forms, and take screenshots | [Agent Browser](https://developers.oxylabs.io/products/agent-browser) with the [MCP server](https://github.com/oxylabs/oxylabs-ab-mcp)                |
+| Let an app or AI agent search the live web and read the pages it finds            | [Web API](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) (`/search` then `/scrape`)                                                                        |
+| Scrape any page as clean Markdown for an LLM or RAG pipeline                      | [Web API `/scrape`](https://developers.oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) with `markdown` output                                                           |
+| Get structured JSON from any page using a plain-English prompt or a schema        | [Web API AI Parsing](https://developers.oxylabs.io/products/web-api/scrape/ai-parsing?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)                                                                      |
+| Get structured data from Google, Amazon, YouTube, Bing, and more without building a parser | [Web API dedicated scrapers](https://developers.oxylabs.io/products/web-api/scrape/dedicated-scrapers?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)                                             |
+| Scrape thousands of URLs                                                          | [Web API delivery modes](https://developers.oxylabs.io/products/web-api/scrape/delivery-modes?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) (async batch)                                                |
+| Give an AI assistant live web search and scraping tools                           | [Web API](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) with the [Web API MCP server](https://github.com/oxylabs/web-api-mcp)                             |
+| Give an AI assistant a remote browser to navigate pages, click, fill forms, and take screenshots | [Agent Browser](https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) with the [MCP server](https://github.com/oxylabs/oxylabs-ab-mcp)                |
 | Have my AI coding assistant write correct Oxylabs code                            | [Web API skills](https://github.com/oxylabs/web-api-skills) and [Agent Skills](https://github.com/oxylabs/agent-skills)                                     |
-| Automate or test a website with Playwright or Puppeteer                           | [Agent Browser](https://developers.oxylabs.io/products/agent-browser)                                                                                       |
-| View a site as a visitor from a specific country, city, or ZIP code would         | [Residential Proxies](https://developers.oxylabs.io/products/proxies/residential-proxies)                                                                   |
-| Reach a site that keeps interrupting my existing scraper                          | [Web Unblocker](https://developers.oxylabs.io/products/web-unblocker)                                                                                       |
+| Automate or test a website with Playwright or Puppeteer                           | [Agent Browser](https://developers.oxylabs.io/products/agent-browser?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)                                                                                       |
+| View a site as a visitor from a specific country, city, or ZIP code would         | [Residential Proxies](https://developers.oxylabs.io/products/proxies/residential-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)                                                                   |
+| Reach a site that keeps interrupting my existing scraper                          | [Web Unblocker](https://developers.oxylabs.io/products/web-unblocker?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)                                                                                       |
 
 ## Getting started
 
@@ -216,16 +216,16 @@ You can optionally cap spending per instance at creation. A new account includes
 
 **Quick-start guides:**
 
-- [Web API](https://developers.oxylabs.io/get-started/quick-start-web-api)
-- [Proxies](https://developers.oxylabs.io/get-started/quick-start-proxies)
-- [Web Unblocker](https://developers.oxylabs.io/get-started/quick-start-web-unblocker)
-- [Agent Browser](https://developers.oxylabs.io/get-started/quick-start-agent-browser)
+- [Web API](https://developers.oxylabs.io/get-started/quick-start-web-api?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
+- [Proxies](https://developers.oxylabs.io/get-started/quick-start-proxies?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
+- [Web Unblocker](https://developers.oxylabs.io/get-started/quick-start-web-unblocker?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
+- [Agent Browser](https://developers.oxylabs.io/get-started/quick-start-agent-browser?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
 
-Prefer to let your AI assistant handle setup? Install [Agent Skills](https://developers.oxylabs.io/ai-workflows/agent-skills).
+Prefer to let your AI assistant handle setup? Install [Agent Skills](https://developers.oxylabs.io/ai-workflows/agent-skills?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
 
 ## Integrations
 
-Our step-by-step [integration guides](https://developers.oxylabs.io/integrations) cover third-party tools including Playwright, Puppeteer, Scrapy, and Selenium, plus browser and multi-login tools for proxies.
+Our step-by-step [integration guides](https://developers.oxylabs.io/integrations?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) cover third-party tools including Playwright, Puppeteer, Scrapy, and Selenium, plus browser and multi-login tools for proxies.
 
 ## Agent Skills and MCP server for AI workflows
 
@@ -250,7 +250,7 @@ One repository, [oxylabs/agent-skills](https://github.com/oxylabs/agent-skills),
 | [`web-unblocker`](https://github.com/oxylabs/agent-skills/blob/main/skills/web-unblocker/SKILL.md) | Route traffic through the correct gateways, manage custom headers, toggle JavaScript rendering, and configure SSL |
 
 
-Setup for Claude Desktop and Cursor, the full tool list, and troubleshooting: [Agent Skills docs](https://developers.oxylabs.io/ai-workflows/agent-skills).
+Setup for Claude Desktop and Cursor, the full tool list, and troubleshooting: [Agent Skills docs](https://developers.oxylabs.io/ai-workflows/agent-skills?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
 
 ### MCP server
 
@@ -261,7 +261,7 @@ Each product has its own MCP server and its own credentials. Set up only the one
 | Web API | `oxylabs-web-api-mcp` | Self-hosted, local or HTTP (see Web API for AI agents above) |
 | Agent Browser | `hb-mcp` | Local |
 
-Setup for Claude Desktop and Cursor, the full tool list, and troubleshooting: [MCP docs](https://developers.oxylabs.io/ai-workflows/mcp).
+Setup for Claude Desktop and Cursor, the full tool list, and troubleshooting: [MCP docs](https://developers.oxylabs.io/ai-workflows/mcp?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877).
 
 ## Custom and open-source solutions
 
@@ -286,11 +286,11 @@ Need something tailored to your project? Contact your Dedicated Account Manager,
 - **Certified and audited.** The information security management system is certified to the ISO/IEC 27001:2022 standard for the scope set out in the Trust Center. Web API and Web Unblocker have completed independent SOC 2 Type 2 audits.
 - **Your responsibility.** Customers remain responsible for ensuring their use of Oxylabs services complies with applicable laws, regulations, and third-party terms.
 
-Learn more: [How does Oxylabs ensure compliance and ethical use of its services?](https://developers.oxylabs.io/help-center/most-popular-questions/how-does-oxylabs-ensure-compliance-and-ethical-use-of-its-services) or [Is web scraping legal?](https://developers.oxylabs.io/help-center/most-popular-questions/is-web-scraping-legal)
+Learn more: [How does Oxylabs ensure compliance and ethical use of its services?](https://developers.oxylabs.io/help-center/most-popular-questions/how-does-oxylabs-ensure-compliance-and-ethical-use-of-its-services?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877) or [Is web scraping legal?](https://developers.oxylabs.io/help-center/most-popular-questions/is-web-scraping-legal?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
 
 ## Community and support
 
 - **24/7 support:** live chat in the dashboard or email [support@oxylabs.io](mailto:support@oxylabs.io).
-- **Documentation:** [developers.oxylabs.io](https://developers.oxylabs.io)
+- **Documentation:** [developers.oxylabs.io](https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
 - **Community:** [YouTube](https://www.youtube.com/@oxylabs) · [X](https://x.com/oxylabs_io) · [LinkedIn](https://www.linkedin.com/company/oxylabs-io/)
-- **What's new:** check our [Changelog](https://developers.oxylabs.io/changelog)
+- **What's new:** check our [Changelog](https://developers.oxylabs.io/changelog?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877)
