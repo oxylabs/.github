@@ -132,7 +132,7 @@ Start with your goal. This table follows the guidance in the Oxylabs [help cente
 
 > [!Tip]
 > **Not sure yet?**
-> Test first in our [Dashboard](https://dashboard.oxylabs.io/en/registration). Every new account gets a $5 welcome credit that works on any product.
+> Test first in our [Dashboard](https://dashboard.oxylabs.io/en/registration). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 
 ## How Oxylabs is different
@@ -160,7 +160,7 @@ Large-scale web access comes down to a few hard problems. Here is how each Oxyla
 - **Global coverage.** 177+ million IPs in 195 countries, with granular geo-targeting.
 - **The right tool for the job.** Residential, mobile, ISP, and datacenter proxies, plus managed products (Web API, Web Unblocker, Agent Browser) when you would rather not run the plumbing yourself.
 - **AI-ready.** Agent Skills, MCP servers, and LangChain and LlamaIndex integrations.
-- **Easy to try.** A $5 welcome credit, a shared credit balance, and quick-start guides that get you to a first request in minutes.
+- **Easy to try.** A shared credit balance and quick-start guides that get you to a first request in minutes.
 - **Security and compliance you can point to.** Our information security management system is certified to ISO/IEC 27001:2022 (for the scope set out in our Trust Center), and Web Unblocker has completed an independent SOC 2 Type 2 audit. See [Trust and responsible use](https://claude.ai/chat/2adf7d51-6b56-4142-b92e-479dae35eba9#trust-and-responsible-use).
 - **Help when you need it.** A 24/7 support team through live chat or email, a Dedicated Account Manager for enterprise customers, and an AI assistant built into the documentation search.
 
@@ -212,7 +212,7 @@ Every product follows the same three-step pattern:
 2. **Connect.** Add the product's endpoint to your code or tool. Web API uses `/search` and `/scrape` with a Bearer API key, proxies connect through an entry point (host and port), Residential Proxies also have an Endpoint Generator, Web Unblocker has a single endpoint, and Agent Browser works with Puppeteer, Playwright, CDP, and MCP clients.
 3. **Send your first request.** Run your script and get your data back.
 
-You can optionally cap spending per instance at creation. A new account includes a $5 welcome credit that works on any product.
+You can optionally cap spending per instance at creation.
 
 **Quick-start guides:**
 
