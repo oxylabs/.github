@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=org-profile&utm_campaign=banner&groupid=877">
-  <img src="https://raw.githubusercontent.com/oxylabs/.github/main/profile/oxylabs-logo.png" alt="Oxylabs Logo" width="200">
+  <img src="https://raw.githubusercontent.com/oxylabs/product-integrations/refs/heads/master/banners/main-banner.png" alt="Oxylabs">
 </a>
 
 # Oxylabs
