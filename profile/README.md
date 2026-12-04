@@ -132,7 +132,7 @@ Start with your goal. This table follows the guidance in the Oxylabs [help cente
 
 > [!Tip]
 > **Not sure yet?**
-> Test first in our [Dashboard](https://dashboard.oxylabs.io/en/registration). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+> Test first in our [Dashboard](https://dashboard.oxylabs.io/en/registration?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877). To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 
 ## How Oxylabs is different
@@ -208,7 +208,7 @@ And by need:
 
 Every product follows the same three-step pattern:
 
-1. **Get access.** Create an account in the [dashboard](https://dashboard.oxylabs.io/en/registration), choose a product, and select Create instance. Your username and password are generated as soon as you confirm. For Web API you get an API key instead.
+1. **Get access.** Create an account in the [dashboard](https://dashboard.oxylabs.io/en/registration?utm_source=github&utm_medium=referral&utm_content=org-profile&groupid=877), choose a product, and select Create instance. Your username and password are generated as soon as you confirm. For Web API you get an API key instead.
 2. **Connect.** Add the product's endpoint to your code or tool. Web API uses `/search` and `/scrape` with a Bearer API key, proxies connect through an entry point (host and port), Residential Proxies also have an Endpoint Generator, Web Unblocker has a single endpoint, and Agent Browser works with Puppeteer, Playwright, CDP, and MCP clients.
 3. **Send your first request.** Run your script and get your data back.
 
